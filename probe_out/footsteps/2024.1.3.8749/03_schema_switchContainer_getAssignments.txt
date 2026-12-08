@@ -1,0 +1,54 @@
+// REQUEST
+{"args":{"uri":"ak.wwise.core.switchContainer.getAssignments"},"options":{},"uri":"ak.wwise.waapi.getSchema"}
+
+// HTTP STATUS 200
+{
+    "resultSchema":  {
+                         "type":  "object",
+                         "properties":  {
+                                            "return":  {
+                                                           "type":  "array",
+                                                           "description":  "List of assignments (pairs of child and state).",
+                                                           "items":  {
+                                                                         "type":  "object",
+                                                                         "properties":  {
+                                                                                            "stateOrSwitch":  {
+                                                                                                                  "description":  "The ID (GUID), name, or path of the State or Switch to which the child is assigned.",
+                                                                                                                  "$ref":  "waapi_definitions.json#/definitions/objectArg"
+                                                                                                              },
+                                                                                            "child":  {
+                                                                                                          "description":  "The ID (GUID), name, or path of the child assigned to a State.",
+                                                                                                          "$ref":  "waapi_definitions.json#/definitions/objectArg"
+                                                                                                      }
+                                                                                        },
+                                                                         "required":  [
+                                                                                          "child",
+                                                                                          "stateOrSwitch"
+                                                                                      ],
+                                                                         "description":  "Assignment (pair of child and state).",
+                                                                         "additionalProperties":  false
+                                                                     }
+                                                       }
+                                        }
+                     },
+    "argsSchema":  {
+                       "type":  "object",
+                       "properties":  {
+                                          "id":  {
+                                                     "description":  "The ID (GUID), name, or path of the Switch Container.",
+                                                     "$ref":  "waapi_definitions.json#/definitions/objectArg"
+                                                 }
+                                      },
+                       "required":  [
+                                        "id"
+                                    ],
+                       "additionalProperties":  false
+                   },
+    "optionsSchema":  {
+                          "type":  "object",
+                          "properties":  {
+
+                                         },
+                          "additionalProperties":  false
+                      }
+}

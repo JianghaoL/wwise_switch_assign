@@ -1,0 +1,11 @@
+// REQUEST
+{"args":{"waql":"$ \"{00000000-0000-0000-0000-000000000000}\" select referencesTo where type = \"SwitchContainer\""},"options":{"return":["id","name","type"]},"uri":"ak.wwise.core.object.get"}
+
+// HTTP STATUS 500
+{
+    "details":  {
+
+                },
+    "message":  "$ \"{00000000-0000-0000-0000-000000000000}\" select referencesTo where type = \"SwitchContainer\" - Object not found",
+    "uri":  "ak.wwise.query.invalid_query"
+}

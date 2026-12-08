@@ -1,0 +1,28 @@
+// REQUEST
+{"args":{"waql":"$ \"{513DDCB5-802B-4C0F-98E2-E97E33CCCFF6}\" select children"},"options":{"return":["id","name","type"]},"uri":"ak.wwise.core.object.get"}
+
+// HTTP STATUS 200
+{
+    "return":  [
+                   {
+                       "id":  "{C09E93B6-0C5C-41BB-A2F2-873B31117A4A}",
+                       "name":  "Grass",
+                       "type":  "Switch"
+                   },
+                   {
+                       "id":  "{2D613AE0-FE5B-42E7-9693-0993428A5D7A}",
+                       "name":  "Stone",
+                       "type":  "Switch"
+                   },
+                   {
+                       "id":  "{06B40DB5-A5FC-4263-8D09-4E66964C55BE}",
+                       "name":  "Snow",
+                       "type":  "Switch"
+                   },
+                   {
+                       "id":  "{DE15447D-76DA-4876-8F1E-5C2E81825D5E}",
+                       "name":  "Dirt",
+                       "type":  "Switch"
+                   }
+               ]
+}

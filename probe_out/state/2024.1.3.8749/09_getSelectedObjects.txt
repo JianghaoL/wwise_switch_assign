@@ -1,0 +1,13 @@
+// REQUEST
+{"args":{},"options":{"return":["id","name","type"]},"uri":"ak.wwise.ui.getSelectedObjects"}
+
+// HTTP STATUS 200
+{
+    "objects":  [
+                    {
+                        "type":  "SwitchContainer",
+                        "name":  "State_Switch",
+                        "id":  "{CFA3C056-C8CB-4135-955D-0FBF604E1118}"
+                    }
+                ]
+}

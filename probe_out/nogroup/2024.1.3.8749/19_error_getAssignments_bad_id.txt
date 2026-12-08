@@ -1,0 +1,11 @@
+// REQUEST
+{"args":{"id":"{00000000-0000-0000-0000-000000000001}"},"options":{},"uri":"ak.wwise.core.switchContainer.getAssignments"}
+
+// HTTP STATUS 500
+{
+    "details":  {
+                    "object":  "{00000000-0000-0000-0000-000000000001}"
+                },
+    "message":  "Object ID \u0027{00000000-0000-0000-0000-000000000001}\u0027 is unknown.",
+    "uri":  "ak.wwise.invalid_arguments"
+}

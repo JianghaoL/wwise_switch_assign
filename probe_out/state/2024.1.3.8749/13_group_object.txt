@@ -1,0 +1,13 @@
+// REQUEST
+{"args":{"waql":"$ \"{16BDC7EB-A083-429C-BEAD-673A06AF26C9}\""},"options":{"return":["id","name","type"]},"uri":"ak.wwise.core.object.get"}
+
+// HTTP STATUS 200
+{
+    "return":  [
+                   {
+                       "type":  "StateGroup",
+                       "name":  "PlayerState",
+                       "id":  "{16BDC7EB-A083-429C-BEAD-673A06AF26C9}"
+                   }
+               ]
+}

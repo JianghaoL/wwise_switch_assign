@@ -1,0 +1,33 @@
+// REQUEST
+{"args":{"uri":"ak.wwise.core.undo.endGroup"},"options":{},"uri":"ak.wwise.waapi.getSchema"}
+
+// HTTP STATUS 200
+{
+    "resultSchema":  {
+                         "type":  "object",
+                         "properties":  {
+
+                                        },
+                         "additionalProperties":  false
+                     },
+    "argsSchema":  {
+                       "type":  "object",
+                       "properties":  {
+                                          "displayName":  {
+                                                              "type":  "string",
+                                                              "description":  "The name that is displayed in the history for this undo group."
+                                                          }
+                                      },
+                       "required":  [
+                                        "displayName"
+                                    ],
+                       "additionalProperties":  false
+                   },
+    "optionsSchema":  {
+                          "type":  "object",
+                          "properties":  {
+
+                                         },
+                          "additionalProperties":  false
+                      }
+}

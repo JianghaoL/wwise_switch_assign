@@ -1,0 +1,38 @@
+// REQUEST
+{"args":{"waql":"$ \"{BF92D743-A5F8-4006-8EAF-27ED3212EF03}\" select children"},"options":{"return":["id","name","type"]},"uri":"ak.wwise.core.object.get"}
+
+// HTTP STATUS 200
+{
+    "return":  [
+                   {
+                       "type":  "Sound",
+                       "name":  "Grass",
+                       "id":  "{A98C58C3-C0CA-431C-AA93-D79268DFD30D}"
+                   },
+                   {
+                       "type":  "Sound",
+                       "name":  "Wood",
+                       "id":  "{FC4471AB-4B5E-4A08-8FF5-FFE0B341AD77}"
+                   },
+                   {
+                       "type":  "Sound",
+                       "name":  "mud",
+                       "id":  "{0CFB2026-E566-453E-A605-4044E1E575F1}"
+                   },
+                   {
+                       "type":  "Sound",
+                       "name":  "stone",
+                       "id":  "{A753896C-7F35-419F-9BD6-9FFDA478B4DC}"
+                   },
+                   {
+                       "type":  "Sound",
+                       "name":  "Wet Grass",
+                       "id":  "{A80C175D-2F3D-4251-BE6B-C9B88E686FE8}"
+                   },
+                   {
+                       "type":  "Sound",
+                       "name":  "Gravel",
+                       "id":  "{DE448305-4379-45C6-AE10-ED2E0FE99322}"
+                   }
+               ]
+}

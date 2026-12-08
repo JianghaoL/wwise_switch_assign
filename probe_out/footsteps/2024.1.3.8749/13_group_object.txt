@@ -1,0 +1,13 @@
+// REQUEST
+{"args":{"waql":"$ \"{513DDCB5-802B-4C0F-98E2-E97E33CCCFF6}\""},"options":{"return":["id","name","type"]},"uri":"ak.wwise.core.object.get"}
+
+// HTTP STATUS 200
+{
+    "return":  [
+                   {
+                       "type":  "SwitchGroup",
+                       "name":  "Surface",
+                       "id":  "{513DDCB5-802B-4C0F-98E2-E97E33CCCFF6}"
+                   }
+               ]
+}

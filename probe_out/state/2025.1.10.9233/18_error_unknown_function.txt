@@ -1,0 +1,11 @@
+// REQUEST
+{"args":{},"options":{},"uri":"ak.wwise.core.doesNotExist"}
+
+// HTTP STATUS 500
+{
+    "message":  "The procedure URI is unknown.",
+    "details":  {
+
+                },
+    "uri":  "ak.wwise.invalid_procedure_uri"
+}

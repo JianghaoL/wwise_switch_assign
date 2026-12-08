@@ -1,0 +1,13 @@
+// REQUEST
+{"args":{"waql":"$ \"{6C24159D-B47F-419D-996F-85CD8DE6CF6E}\" select children"},"options":{"return":["id","name","type"]},"uri":"ak.wwise.core.object.get"}
+
+// HTTP STATUS 200
+{
+    "return":  [
+                   {
+                       "type":  "Sound",
+                       "name":  "Grass",
+                       "id":  "{1FCA9DAA-E739-41B0-AEFE-8F78B29744BD}"
+                   }
+               ]
+}

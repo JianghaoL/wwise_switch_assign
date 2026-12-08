@@ -1,0 +1,11 @@
+// REQUEST
+{"args":{"waql":"$ this is not waql"},"options":{"return":["id"]},"uri":"ak.wwise.core.object.get"}
+
+// HTTP STATUS 500
+{
+    "details":  {
+
+                },
+    "message":  "$ this is not waql - Syntax error in query (3)",
+    "uri":  "ak.wwise.query.invalid_query"
+}

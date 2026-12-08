@@ -1,0 +1,39 @@
+// REQUEST
+{"args":{"uri":"ak.wwise.core.switchContainer.addAssignment"},"options":{},"uri":"ak.wwise.waapi.getSchema"}
+
+// HTTP STATUS 200
+{
+    "resultSchema":  {
+                         "type":  "object",
+                         "properties":  {
+
+                                        },
+                         "additionalProperties":  false
+                     },
+    "argsSchema":  {
+                       "type":  "object",
+                       "properties":  {
+                                          "child":  {
+                                                        "description":  "The ID (GUID), name, or path of the object to assign to a State. This object must be the child of a Switch Container.",
+                                                        "$ref":  "waapi_definitions.json#/definitions/objectArg"
+                                                    },
+                                          "stateOrSwitch":  {
+                                                                "description":  "The ID (GUID), name, or path of the State or Switch with which to assign. Must be the child of the Switch Group or State Group that is currently set for the Switch Container.",
+                                                                "$ref":  "waapi_definitions.json#/definitions/objectArg"
+                                                            }
+                                      },
+                       "required":  [
+                                        "child",
+                                        "stateOrSwitch"
+                                    ],
+                       "additionalProperties":  false
+                   },
+    "optionsSchema":  {
+                          "type":  "object",
+                          "properties":  {
+
+                                         },
+                          "additionalProperties":  false
+                      },
+    "description":  "Assigns a Switch Container\u0027s child to a Switch. This is the equivalent of doing a drag\u0026drop of the child to a state in the Assigned Objects view. The child is always added at the end for each state."
+}

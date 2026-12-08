@@ -1,0 +1,23 @@
+// REQUEST
+{"args":{"waql":"$ \"{CFA3C056-C8CB-4135-955D-0FBF604E1118}\" select children"},"options":{"return":["id","name","type"]},"uri":"ak.wwise.core.object.get"}
+
+// HTTP STATUS 200
+{
+    "return":  [
+                   {
+                       "type":  "Sound",
+                       "name":  "Alive",
+                       "id":  "{AD5A7AFF-CCB0-4996-B51D-00903DAF48C4}"
+                   },
+                   {
+                       "type":  "Sound",
+                       "name":  "Dead",
+                       "id":  "{7477CED1-47E7-4556-953D-9D59A5333A47}"
+                   },
+                   {
+                       "type":  "Sound",
+                       "name":  "Hurt",
+                       "id":  "{7FD0AE73-79ED-4F1F-8C4D-04AAAE99F6AD}"
+                   }
+               ]
+}

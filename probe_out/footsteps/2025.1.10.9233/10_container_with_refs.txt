@@ -1,0 +1,20 @@
+// REQUEST
+{"args":{"waql":"$ \"{BF92D743-A5F8-4006-8EAF-27ED3212EF03}\""},"options":{"return":["id","name","type","@SwitchGroupOrStateGroup","@DefaultSwitchOrState"]},"uri":"ak.wwise.core.object.get"}
+
+// HTTP STATUS 200
+{
+    "return":  [
+                   {
+                       "id":  "{BF92D743-A5F8-4006-8EAF-27ED3212EF03}",
+                       "name":  "Footstep_Switch",
+                       "type":  "SwitchContainer",
+                       "@SwitchGroupOrStateGroup":  {
+                                                        "id":  "{513DDCB5-802B-4C0F-98E2-E97E33CCCFF6}",
+                                                        "name":  "Surface"
+                                                    },
+                       "@DefaultSwitchOrState":  {
+                                                     "id":  "{00000000-0000-0000-0000-000000000000}"
+                                                 }
+                   }
+               ]
+}

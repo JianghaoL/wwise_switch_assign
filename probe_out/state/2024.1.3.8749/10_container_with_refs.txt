@@ -1,0 +1,21 @@
+// REQUEST
+{"args":{"waql":"$ \"{CFA3C056-C8CB-4135-955D-0FBF604E1118}\""},"options":{"return":["id","name","type","@SwitchGroupOrStateGroup","@DefaultSwitchOrState"]},"uri":"ak.wwise.core.object.get"}
+
+// HTTP STATUS 200
+{
+    "return":  [
+                   {
+                       "type":  "SwitchContainer",
+                       "name":  "State_Switch",
+                       "id":  "{CFA3C056-C8CB-4135-955D-0FBF604E1118}",
+                       "@DefaultSwitchOrState":  {
+                                                     "name":  "None",
+                                                     "id":  "{BC504C31-3900-41D9-BF0D-28F00D1261FA}"
+                                                 },
+                       "@SwitchGroupOrStateGroup":  {
+                                                        "name":  "PlayerState",
+                                                        "id":  "{16BDC7EB-A083-429C-BEAD-673A06AF26C9}"
+                                                    }
+                   }
+               ]
+}

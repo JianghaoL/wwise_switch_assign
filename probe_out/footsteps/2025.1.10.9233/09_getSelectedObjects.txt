@@ -1,0 +1,13 @@
+// REQUEST
+{"args":{},"options":{"return":["id","name","type"]},"uri":"ak.wwise.ui.getSelectedObjects"}
+
+// HTTP STATUS 200
+{
+    "objects":  [
+                    {
+                        "id":  "{BF92D743-A5F8-4006-8EAF-27ED3212EF03}",
+                        "name":  "Footstep_Switch",
+                        "type":  "SwitchContainer"
+                    }
+                ]
+}

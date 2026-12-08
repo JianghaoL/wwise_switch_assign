@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "commands": [
+    {
+      "id": "lijianghao.switch_assign.preview",
+      "displayName": "Switch Assign: 预览 (Dry-run)",
+      "program": "C:/Tools/SwitchAssign/SwitchAssign.exe",
+      "args": "${id} --report-dir \"C:/Tools/SwitchAssign/reports\"",
+      "cwd": "",
+      "startMode": "MultipleSelectionSingleProcessSpaceSeparated",
+      "redirectOutputs": true,
+      "contextMenu": {
+        "basePath": "Switch Assign",
+        "visibleFor": "SwitchContainer"
+      }
+    },
+    {
+      "id": "lijianghao.switch_assign.apply",
+      "displayName": "Switch Assign: 执行分配",
+      "program": "C:/Tools/SwitchAssign/SwitchAssign.exe",
+      "args": "${id} --apply --report-dir \"C:/Tools/SwitchAssign/reports\"",
+      "cwd": "",
+      "startMode": "MultipleSelectionSingleProcessSpaceSeparated",
+      "redirectOutputs": true,
+      "contextMenu": {
+        "basePath": "Switch Assign",
+        "visibleFor": "SwitchContainer"
+      }
+    }
+  ]
+}

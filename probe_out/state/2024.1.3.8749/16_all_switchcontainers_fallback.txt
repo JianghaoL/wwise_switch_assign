@@ -1,0 +1,47 @@
+// REQUEST
+{"args":{"waql":"$ from type SwitchContainer"},"options":{"return":["id","name","@SwitchGroupOrStateGroup"]},"uri":"ak.wwise.core.object.get"}
+
+// HTTP STATUS 200
+{
+    "return":  [
+                   {
+                       "name":  "Footstep_Switch",
+                       "id":  "{BF92D743-A5F8-4006-8EAF-27ED3212EF03}",
+                       "@SwitchGroupOrStateGroup":  {
+                                                        "name":  "Surface",
+                                                        "id":  "{513DDCB5-802B-4C0F-98E2-E97E33CCCFF6}"
+                                                    }
+                   },
+                   {
+                       "name":  "NoGroup_Switch",
+                       "id":  "{6C24159D-B47F-419D-996F-85CD8DE6CF6E}",
+                       "@SwitchGroupOrStateGroup":  {
+                                                        "id":  "{00000000-0000-0000-0000-000000000000}"
+                                                    }
+                   },
+                   {
+                       "name":  "State_Switch",
+                       "id":  "{CFA3C056-C8CB-4135-955D-0FBF604E1118}",
+                       "@SwitchGroupOrStateGroup":  {
+                                                        "name":  "PlayerState",
+                                                        "id":  "{16BDC7EB-A083-429C-BEAD-673A06AF26C9}"
+                                                    }
+                   },
+                   {
+                       "name":  "Bodyfall_Switch",
+                       "id":  "{92EC8D70-FAB3-4892-A1BC-C0BC48F5F8EE}",
+                       "@SwitchGroupOrStateGroup":  {
+                                                        "name":  "Surface",
+                                                        "id":  "{513DDCB5-802B-4C0F-98E2-E97E33CCCFF6}"
+                                                    }
+                   },
+                   {
+                       "name":  "FS_Prefix_Switch",
+                       "id":  "{E473C2B6-6744-4A38-BF53-219587D2864B}",
+                       "@SwitchGroupOrStateGroup":  {
+                                                        "name":  "Material",
+                                                        "id":  "{9E430579-95E3-40F6-8626-45D55AF3FC23}"
+                                                    }
+                   }
+               ]
+}

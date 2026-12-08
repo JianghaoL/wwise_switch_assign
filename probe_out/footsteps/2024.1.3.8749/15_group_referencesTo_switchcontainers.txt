@@ -1,0 +1,18 @@
+// REQUEST
+{"args":{"waql":"$ \"{513DDCB5-802B-4C0F-98E2-E97E33CCCFF6}\" select referencesTo where type = \"SwitchContainer\""},"options":{"return":["id","name","type"]},"uri":"ak.wwise.core.object.get"}
+
+// HTTP STATUS 200
+{
+    "return":  [
+                   {
+                       "type":  "SwitchContainer",
+                       "name":  "Footstep_Switch",
+                       "id":  "{BF92D743-A5F8-4006-8EAF-27ED3212EF03}"
+                   },
+                   {
+                       "type":  "SwitchContainer",
+                       "name":  "Bodyfall_Switch",
+                       "id":  "{92EC8D70-FAB3-4892-A1BC-C0BC48F5F8EE}"
+                   }
+               ]
+}

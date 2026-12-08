@@ -1,0 +1,16 @@
+// REQUEST
+{"args":{"id":"{BF92D743-A5F8-4006-8EAF-27ED3212EF03}"},"options":{},"uri":"ak.wwise.core.switchContainer.getAssignments"}
+
+// HTTP STATUS 200
+{
+    "return":  [
+                   {
+                       "child":  "{DE448305-4379-45C6-AE10-ED2E0FE99322}",
+                       "stateOrSwitch":  "{DE15447D-76DA-4876-8F1E-5C2E81825D5E}"
+                   },
+                   {
+                       "child":  "{A98C58C3-C0CA-431C-AA93-D79268DFD30D}",
+                       "stateOrSwitch":  "{C09E93B6-0C5C-41BB-A2F2-873B31117A4A}"
+                   }
+               ]
+}

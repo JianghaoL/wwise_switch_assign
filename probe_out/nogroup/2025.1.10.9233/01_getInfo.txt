@@ -1,0 +1,32 @@
+// REQUEST
+{"args":{},"options":{},"uri":"ak.wwise.core.getInfo"}
+
+// HTTP STATUS 200
+{
+    "directories":  {
+                        "user":  "C:\\Users\\Jianghao\\AppData\\Roaming\\Audiokinetic\\Wwise",
+                        "bin":  "F:\\AudioKinetics\\Wwise_2025.1.10.9233\\Authoring\\x64\\Release\\bin\\",
+                        "authoring":  "F:\\AudioKinetics\\Wwise_2025.1.10.9233\\Authoring\\",
+                        "help":  "F:\\AudioKinetics\\Wwise_2025.1.10.9233\\Authoring\\Help\\",
+                        "install":  "F:\\AudioKinetics\\Wwise_2025.1.10.9233\\"
+                    },
+    "displayName":  "Wwise",
+    "platform":  "x64",
+    "version":  {
+                    "displayName":  "v2025.1.10",
+                    "build":  9233,
+                    "nickname":  "",
+                    "schema":  133,
+                    "major":  1,
+                    "minor":  10,
+                    "year":  2025
+                },
+    "sessionId":  "{7A34C533-8361-46BE-A5E4-212EB760DCCE}",
+    "apiVersion":  1,
+    "copyright":  "(C) 2006-2026. Audiokinetic Inc. All rights reserved.",
+    "branch":  "wwise_v2025.1.10",
+    "configuration":  "release",
+    "processId":  9548,
+    "processPath":  "F:\\AudioKinetics\\Wwise_2025.1.10.9233\\Authoring\\x64\\Release\\bin\\Wwise.exe",
+    "isCommandLine":  false
+}

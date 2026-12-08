@@ -1,0 +1,9 @@
+// REQUEST
+{"args":{"id":"{CFA3C056-C8CB-4135-955D-0FBF604E1118}"},"options":{},"uri":"ak.wwise.core.switchContainer.getAssignments"}
+
+// HTTP STATUS 200
+{
+    "return":  [
+
+               ]
+}

@@ -1,0 +1,139 @@
+// REQUEST
+{"args":{"uri":"ak.wwise.core.object.create"},"options":{},"uri":"ak.wwise.waapi.getSchema"}
+
+// HTTP STATUS 200
+{
+    "resultSchema":  {
+                         "type":  "object",
+                         "properties":  {
+                                            "name":  {
+                                                         "type":  "string",
+                                                         "description":  "The name of the newly created Object."
+                                                     },
+                                            "children":  {
+                                                             "type":  "array",
+                                                             "description":  "The children of objects created.",
+                                                             "items":  {
+                                                                           "description":  "An object created.",
+                                                                           "$ref":  "#"
+                                                                       }
+                                                         },
+                                            "id":  {
+                                                       "description":  "The ID (GUID) of the newly created Object.",
+                                                       "$ref":  "common_definitions.json#/definitions/guid"
+                                                   }
+                                        }
+                     },
+    "argsSchema":  {
+                       "type":  "object",
+                       "properties":  {
+                                          "type":  {
+                                                       "type":  "string",
+                                                       "description":  "The type of the new object. Refer to \\ref wobjects_index for possible object types."
+                                                   },
+                                          "notes":  {
+                                                        "type":  "string",
+                                                        "description":  "The notes or comments of the new object."
+                                                    },
+                                          "name":  {
+                                                       "type":  "string",
+                                                       "description":  "The name of the new object."
+                                                   },
+                                          "parent":  {
+                                                         "description":  "The ID (GUID), name, or path of the parent of the new object.",
+                                                         "$ref":  "waapi_definitions.json#/definitions/objectArg"
+                                                     },
+                                          "list":  {
+                                                       "type":  "string",
+                                                       "description":  "The name of the list in which to insert the object. If this argument is set, the object gets inserted in a list owned by the parent and not as a child."
+                                                   },
+                                          "children":  {
+                                                           "$ref":  "#/definitions/children"
+                                                       },
+                                          "platform":  {
+                                                           "description":  "The ID (GUID) or unique name of the platform used when setting properties via this command. Not specifying a platform sets the value for all linked platforms.",
+                                                           "$ref":  "waapi_definitions.json#/definitions/platformArg"
+                                                       },
+                                          "onNameConflict":  {
+                                                                 "type":  "string",
+                                                                 "description":  "The action to take if \"parent\" already has a child with the same name. Default value is \"fail\". Refer to \\ref waapi_create_objects_modes for more information.",
+                                                                 "enum":  [
+                                                                              "rename",
+                                                                              "replace",
+                                                                              "fail",
+                                                                              "merge"
+                                                                          ]
+                                                             },
+                                          "id":  {
+                                                     "description":  "For internal use only! The ID (GUID) to assign to the newly created Object.",
+                                                     "$ref":  "common_definitions.json#/definitions/guid"
+                                                 },
+                                          "autoAddToSourceControl":  {
+                                                                         "type":  "boolean",
+                                                                         "description":  "Determines if Wwise automatically performs an Add source control operation for affected work units. Defaults to true."
+                                                                     }
+                                      },
+                       "required":  [
+                                        "type",
+                                        "name",
+                                        "parent"
+                                    ],
+                       "additionalProperties":  false,
+                       "patternProperties":  {
+                                                 "^@[:_a-zA-Z0-9]+$":  {
+                                                                           "description":  "Sets the value of property \\@propertyName. Refer to \\ref wobjects_index for property names.",
+                                                                           "$ref":  "common_definitions.json#/definitions/propertyValue"
+                                                                       }
+                                             },
+                       "definitions":  {
+                                           "children":  {
+                                                            "type":  "array",
+                                                            "description":  "An array of child objects to be created.",
+                                                            "items":  {
+                                                                          "type":  "object",
+                                                                          "properties":  {
+                                                                                             "type":  {
+                                                                                                          "type":  "string",
+                                                                                                          "description":  "The type of the new object.  Refer to \\ref wobjects_index for possible object types or \\ref wobjectnodetypes for possible node types"
+                                                                                                      },
+                                                                                             "notes":  {
+                                                                                                           "type":  "string",
+                                                                                                           "description":  "The notes or comments of the new object."
+                                                                                                       },
+                                                                                             "name":  {
+                                                                                                          "type":  "string",
+                                                                                                          "description":  "The name of the new object."
+                                                                                                      },
+                                                                                             "children":  {
+                                                                                                              "description":  "An array of child objects to be created (Recursive).",
+                                                                                                              "$ref":  "#/definitions/children"
+                                                                                                          },
+                                                                                             "id":  {
+                                                                                                        "description":  "For internal use only! The ID (GUID) to assign to the newly created Object.",
+                                                                                                        "$ref":  "common_definitions.json#/definitions/guid"
+                                                                                                    }
+                                                                                         },
+                                                                          "required":  [
+                                                                                           "type",
+                                                                                           "name"
+                                                                                       ],
+                                                                          "description":  "A child objects to be created.",
+                                                                          "additionalProperties":  false,
+                                                                          "patternProperties":  {
+                                                                                                    "^@[:_a-zA-Z0-9]+$":  {
+                                                                                                                              "description":  "Sets the value of property \\@propertyName. Refer to \\ref wobjects_index for property names.",
+                                                                                                                              "$ref":  "common_definitions.json#/definitions/propertyValue"
+                                                                                                                          }
+                                                                                                }
+                                                                      }
+                                                        }
+                                       }
+                   },
+    "optionsSchema":  {
+                          "type":  "object",
+                          "properties":  {
+
+                                         },
+                          "additionalProperties":  false
+                      }
+}

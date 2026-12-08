@@ -1,0 +1,47 @@
+// REQUEST
+{"args":{"uri":"ak.wwise.core.object.setReference"},"options":{},"uri":"ak.wwise.waapi.getSchema"}
+
+// HTTP STATUS 200
+{
+    "resultSchema":  {
+                         "type":  "object",
+                         "properties":  {
+
+                                        },
+                         "additionalProperties":  false
+                     },
+    "argsSchema":  {
+                       "type":  "object",
+                       "properties":  {
+                                          "object":  {
+                                                         "description":  "The ID (GUID), name, or path of the object which has the reference.",
+                                                         "$ref":  "waapi_definitions.json#/definitions/objectArg"
+                                                     },
+                                          "reference":  {
+                                                            "type":  "string",
+                                                            "description":  "The name of the reference to set. Refer to \\ref wobjects_index for more information on the references available."
+                                                        },
+                                          "platform":  {
+                                                           "description":  "The ID (GUID) or unique name of the platform to link the reference. Set to null-guid for unlinked reference.",
+                                                           "$ref":  "waapi_definitions.json#/definitions/platformArg"
+                                                       },
+                                          "value":  {
+                                                        "description":  "The ID (GUID), name, path or definition of the object to be referred to.",
+                                                        "$ref":  "waapi_definitions.json#/definitions/objectArg"
+                                                    }
+                                      },
+                       "required":  [
+                                        "object",
+                                        "reference",
+                                        "value"
+                                    ],
+                       "additionalProperties":  false
+                   },
+    "optionsSchema":  {
+                          "type":  "object",
+                          "properties":  {
+
+                                         },
+                          "additionalProperties":  false
+                      }
+}

@@ -1,0 +1,19 @@
+// REQUEST
+{"args":{"waql":"$ \"{6C24159D-B47F-419D-996F-85CD8DE6CF6E}\""},"options":{"return":["id","name","type","@SwitchGroupOrStateGroup","@DefaultSwitchOrState"]},"uri":"ak.wwise.core.object.get"}
+
+// HTTP STATUS 200
+{
+    "return":  [
+                   {
+                       "id":  "{6C24159D-B47F-419D-996F-85CD8DE6CF6E}",
+                       "name":  "NoGroup_Switch",
+                       "type":  "SwitchContainer",
+                       "@SwitchGroupOrStateGroup":  {
+                                                        "id":  "{00000000-0000-0000-0000-000000000000}"
+                                                    },
+                       "@DefaultSwitchOrState":  {
+                                                     "id":  "{00000000-0000-0000-0000-000000000000}"
+                                                 }
+                   }
+               ]
+}
